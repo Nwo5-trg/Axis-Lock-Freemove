@@ -1,7 +1,7 @@
-#include <Geode/modify/EditorUI.hpp>
 #include <Geode/modify/LevelEditorLayer.hpp>
-#include <nwo5.silly-api/include.hpp>
+#include <Geode/modify/EditorUI.hpp>
 #include <alphalaneous.editor-touch-api/Events.hpp>
+#include <nwo5.silly-api/include.hpp>
 #include "settings.hpp"
 
 using namespace nwo5::prelude;
