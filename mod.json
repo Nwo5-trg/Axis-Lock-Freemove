@@ -1,0 +1,31 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "nwo5.axis-lock-freemove",
+	"name": "axis lock freemove",
+	"version": "v1.0.0",
+	"developer": "nwo5",
+	"description": "",
+	"dependencies": {
+		"geode.node-ids": ">=v1.24.0-beta.1",
+		"nwo5.silly-api": ">=3.2.0",
+		"alphalaneous.editor-touch-api": ">=1.0.0-beta.8"
+	},
+	"links": {
+		"source": "https://github.com/Nwo5-trg/Axis-Lock-Freemove",
+		"community": "https://discord.gg/AeFeYWGUxZ"
+	},
+	"tags": ["offline"],
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Enabled",
+			"default": true
+		}
+	}
+}
